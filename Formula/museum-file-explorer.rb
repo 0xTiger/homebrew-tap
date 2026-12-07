@@ -3,22 +3,22 @@
 class MuseumFileExplorer < Formula
   desc "Walk through your filesystem as a 3D library: folders are rooms, files are books"
   homepage "https://github.com/0xTiger/museum-file-explorer"
-  version "0.1.0"
+  version "0.2.0"
 
   on_macos do
     # Universal binary: Apple Silicon and Intel.
-    url "https://github.com/0xTiger/museum-file-explorer/releases/download/v0.1.0/museum-file-explorer-universal-apple-darwin.tar.gz"
-    sha256 "91164039b4115aa16063575de91f39c119ded16b79f43bb6a9b2ab287821be94"
+    url "https://github.com/0xTiger/museum-file-explorer/releases/download/v0.2.0/museum-file-explorer-macos.tar.gz"
+    sha256 "37aa3a8c429ac0ef6220541d637f5d5194c37457c8a09af6472de86852d110b4"
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/0xTiger/museum-file-explorer/releases/download/v0.1.0/museum-file-explorer-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "3e13a55abf8b42fba4663736a07f0a710d4aef77c8aec21e2a2571ffe9959631"
+      url "https://github.com/0xTiger/museum-file-explorer/releases/download/v0.2.0/museum-file-explorer-linux-x86_64.tar.gz"
+      sha256 "3b9976ddeaf8755da07dc37a8b9d36859f0e5859027313789ad5cea480f40e99"
     end
     on_arm do
-      url "https://github.com/0xTiger/museum-file-explorer/releases/download/v0.1.0/museum-file-explorer-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "81ce16a83d440971fad4e5dd0a8564e38bd9c6a79098ffe0783653bbf4f9666d"
+      url "https://github.com/0xTiger/museum-file-explorer/releases/download/v0.2.0/museum-file-explorer-linux-arm64.tar.gz"
+      sha256 "e201fa55d9be0d2e5b939f01594270791c7e5d0af1659179d36a78124d17cfc4"
     end
   end
 
